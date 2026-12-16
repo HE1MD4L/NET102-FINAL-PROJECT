@@ -1,0 +1,26 @@
+# Python virtual environment and cache
+netauto-env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Config backups made by the tool (they contain device configs)
+backups/*
+!backups/.gitkeep
+
+# Secrets and local settings
+.env
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Big lab files and licensed Cisco images (never upload these)
+*.qcow2
+*.vdi
+*.ova
+*.iso
